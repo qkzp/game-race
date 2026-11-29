@@ -1,0 +1,8 @@
+name = "polytrack-leaderboard"
+main = "worker.js"
+compatibility_date = "2026-06-01"
+
+# No database_id on purpose: wrangler creates the database on the first deploy (wrangler 4.45 or newer).
+[[d1_databases]]
+binding = "DB"
+database_name = "polytrack-leaderboard"
