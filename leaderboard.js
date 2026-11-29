@@ -203,7 +203,15 @@
   #plb-box .plb-row button { flex: 1; }
   #plb-msg { color: #ffd166 !important; min-height: 1.35em; }
   #plb-toast { position: fixed; left: 50%; bottom: 120px; transform: translateX(-50%); z-index: 96; max-width: 90vw; padding: 10px 18px;
-    background: var(--button-color, #112052); font-size: 18px; text-align: center; opacity: 0; pointer-events: none; transition: opacity .3s; }`;
+    background: var(--button-color, #112052); font-size: 18px; text-align: center; opacity: 0; pointer-events: none; transition: opacity .3s; }
+  @media (max-height: 520px) { /* phones held sideways */
+    #plb button { padding: 6px 12px; font-size: 15px; }
+    #plb-box { padding: 12px 16px; }
+    #plb h3 { font-size: 20px; }
+    #plb p { margin: 3px 0 6px; font-size: 13px; }
+    #plb input { margin-bottom: 6px; padding: 6px 8px; font-size: 16px; }
+    #plb-box .plb-row { margin-bottom: 5px; }
+  }`;
 
   const ui = document.createElement("div");
   ui.id = "plb";
